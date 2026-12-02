@@ -1,0 +1,286 @@
+{
+  "driver": {
+    "id": "drv-014",
+    "name": "Test Driver"
+  },
+  "dispatcher": {
+    "name": "Dispatch desk",
+    "phone": "+48 22 555 01 00"
+  },
+  "assignments": [
+    {
+      "id": "asg-1042",
+      "type": "shuttle",
+      "client": "Northfield Manufacturing",
+      "bus": {
+        "plate": "ABC-123",
+        "seats": 49
+      },
+      "start": {
+        "time": "2026-12-02T05:20:00+01:00",
+        "place": "Central Bus Station, Bay 4"
+      },
+      "end": {
+        "time": "2026-12-02T06:10:00+01:00",
+        "place": "Northfield Plant, Gate 2"
+      },
+      "passengers": 42,
+      "itinerary": [
+        {
+          "time": "05:20",
+          "stop": "Central Bus Station"
+        },
+        {
+          "time": "05:35",
+          "stop": "Market Square"
+        },
+        {
+          "time": "06:10",
+          "stop": "Northfield Plant"
+        }
+      ],
+      "status": "not_started",
+      "updatedAt": "2026-12-01T18:00:00+01:00"
+    },
+    {
+      "id": "asg-1043",
+      "type": "coach_transfer",
+      "client": "Alpine Tours",
+      "bus": {
+        "plate": "KRK 7782",
+        "seats": 55
+      },
+      "start": {
+        "time": "2026-12-02T09:30:00+01:00",
+        "place": "City Airport, Arrivals B"
+      },
+      "end": {
+        "time": "2026-12-02T11:15:00+01:00",
+        "place": "Hotel Edelweiss, main entrance"
+      },
+      "passengers": 31,
+      "itinerary": [
+        {
+          "time": "09:30",
+          "stop": "City Airport"
+        },
+        {
+          "time": "10:05",
+          "stop": "Old Town Hotel"
+        },
+        {
+          "time": "11:15",
+          "stop": "Hotel Edelweiss"
+        }
+      ],
+      "status": "not_started",
+      "updatedAt": "2026-12-01T18:00:00+01:00",
+      "notes": "Group is 3 wheelchair users. Lower the ramp at every stop."
+    },
+    {
+      "id": "asg-1044",
+      "type": "shuttle",
+      "client": "Northfield Manufacturing",
+      "bus": {
+        "plate": "ABC-123",
+        "seats": 49
+      },
+      "start": {
+        "time": "2026-12-02T14:30:00+01:00",
+        "place": "Northfield Plant, Gate 2"
+      },
+      "end": {
+        "time": "2026-12-02T15:20:00+01:00",
+        "place": "Central Bus Station, Bay 4"
+      },
+      "passengers": 38,
+      "itinerary": [
+        {
+          "time": "14:30",
+          "stop": "Northfield Plant"
+        },
+        {
+          "time": "14:55",
+          "stop": "Market Square"
+        },
+        {
+          "time": "15:20",
+          "stop": "Central Bus Station"
+        }
+      ],
+      "status": "not_started",
+      "updatedAt": "2026-12-01T18:00:00+01:00"
+    },
+    {
+      "id": "asg-1045",
+      "type": "coach_transfer",
+      "client": "Lakeside Resort",
+      "bus": {
+        "plate": "KRK 7782",
+        "seats": 55
+      },
+      "start": {
+        "time": "2026-12-02T23:15:00+01:00",
+        "place": "Lakeside Resort, front desk"
+      },
+      "end": {
+        "time": "2026-12-03T01:40:00+01:00",
+        "place": "City Airport, Departures"
+      },
+      "passengers": 44,
+      "itinerary": [
+        {
+          "time": "23:15",
+          "stop": "Lakeside Resort"
+        },
+        {
+          "time": "00:20",
+          "stop": "Harbour Hotel"
+        },
+        {
+          "time": "01:40",
+          "stop": "City Airport"
+        }
+      ],
+      "status": "not_started",
+      "updatedAt": "2026-12-01T18:00:00+01:00",
+      "notes": "Night flight group. Be at the desk 10 minutes early."
+    },
+    {
+      "id": "asg-1046",
+      "type": "shuttle",
+      "client": "Northfield Manufacturing",
+      "bus": {
+        "plate": "ABC-123",
+        "seats": 49
+      },
+      "start": {
+        "time": "2026-12-03T05:20:00+01:00",
+        "place": "Central Bus Station, Bay 4"
+      },
+      "end": {
+        "time": "2026-12-03T06:10:00+01:00",
+        "place": "Northfield Plant, Gate 2"
+      },
+      "passengers": 45,
+      "itinerary": [
+        {
+          "time": "05:20",
+          "stop": "Central Bus Station"
+        },
+        {
+          "time": "05:35",
+          "stop": "Market Square"
+        },
+        {
+          "time": "06:10",
+          "stop": "Northfield Plant"
+        }
+      ],
+      "status": "not_started",
+      "updatedAt": "2026-12-01T18:00:00+01:00"
+    },
+    {
+      "id": "asg-1047",
+      "type": "coach_transfer",
+      "client": "Greenway Schools",
+      "bus": {
+        "plate": "WA 4410G",
+        "seats": 63
+      },
+      "start": {
+        "time": "2026-12-03T08:45:00+01:00",
+        "place": "Greenway Primary, car park"
+      },
+      "end": {
+        "time": "2026-12-03T12:30:00+01:00",
+        "place": "Riverside Science Park"
+      },
+      "passengers": 57,
+      "itinerary": [
+        {
+          "time": "08:45",
+          "stop": "Greenway Primary"
+        },
+        {
+          "time": "09:10",
+          "stop": "Maple Street stop"
+        },
+        {
+          "time": "12:30",
+          "stop": "Riverside Science Park"
+        }
+      ],
+      "status": "not_started",
+      "updatedAt": "2026-12-01T18:00:00+01:00"
+    },
+    {
+      "id": "asg-1048",
+      "type": "shuttle",
+      "client": "Brightwave Offices",
+      "bus": {
+        "plate": "ABC-123",
+        "seats": 49
+      },
+      "start": {
+        "time": "2026-12-04T07:00:00+01:00",
+        "place": "Central Bus Station, Bay 2"
+      },
+      "end": {
+        "time": "2026-12-04T07:45:00+01:00",
+        "place": "Brightwave Campus, East"
+      },
+      "passengers": 36,
+      "itinerary": [
+        {
+          "time": "07:00",
+          "stop": "Central Bus Station"
+        },
+        {
+          "time": "07:20",
+          "stop": "Tech Quarter"
+        },
+        {
+          "time": "07:45",
+          "stop": "Brightwave Campus"
+        }
+      ],
+      "status": "not_started",
+      "updatedAt": "2026-12-01T18:00:00+01:00"
+    },
+    {
+      "id": "asg-1049",
+      "type": "coach_transfer",
+      "client": "Alpine Tours",
+      "bus": {
+        "plate": "KRK 7782",
+        "seats": 55
+      },
+      "start": {
+        "time": "2026-12-06T10:00:00+01:00",
+        "place": "Hotel Edelweiss, main entrance"
+      },
+      "end": {
+        "time": "2026-12-06T12:05:00+01:00",
+        "place": "City Airport, Departures"
+      },
+      "passengers": 29,
+      "itinerary": [
+        {
+          "time": "10:00",
+          "stop": "Hotel Edelweiss"
+        },
+        {
+          "time": "10:40",
+          "stop": "Old Town Hotel"
+        },
+        {
+          "time": "12:05",
+          "stop": "City Airport"
+        }
+      ],
+      "status": "not_started",
+      "updatedAt": "2026-12-01T18:00:00+01:00"
+    }
+  ]
+}
